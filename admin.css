@@ -1,0 +1,204 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101014;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor-admin {
+    background: #1c1c23;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 30px;
+    border-radius: 15px;
+    border: 1px solid #b99a55;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* TÍTULOS */
+.contenedor-admin h1 {
+    color: #d4af62;
+    text-align: center;
+    font-size: 27px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.contenedor-admin h2 {
+    text-align: center;
+    font-size: 17px;
+    font-weight: normal;
+    color: #cccccc;
+    margin-bottom: 35px;
+}
+
+/* FORMULARIO */
+#formulario-login {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#formulario-login label {
+    font-size: 14px;
+    color: #dddddd;
+}
+
+#formulario-login input {
+    padding: 13px;
+    border: 1px solid #44444d;
+    border-radius: 7px;
+    background: #101014;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+#formulario-login input:focus {
+    border-color: #d4af62;
+}
+
+/* BOTÓN */
+#formulario-login button {
+    margin-top: 15px;
+    padding: 14px;
+    background: #d4af62;
+    color: #101014;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#formulario-login button:hover {
+    background: #e7c77e;
+}
+
+/* MENSAJES */
+#mensaje {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+    color: #d4af62;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+@media (max-width: 480px) {
+    .contenedor-admin {
+        padding: 30px 22px;
+    }
+}
+/* PANEL DE ADMINISTRACIÓN */
+
+#panel-administracion {
+    margin-top: 30px;
+}
+
+#panel-administracion h2 {
+    color: #d4af62;
+    margin-bottom: 25px;
+}
+
+#panel-administracion h3 {
+    color: #d4af62;
+    font-size: 18px;
+    margin: 25px 0 15px;
+}
+
+#formulario-producto {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#formulario-producto label {
+    color: #dddddd;
+    font-size: 14px;
+}
+
+#formulario-producto input,
+#formulario-producto select {
+    padding: 13px;
+    border: 1px solid #44444d;
+    border-radius: 7px;
+    background: #101014;
+    color: white;
+    font-size: 15px;
+    width: 100%;
+}
+
+#formulario-producto button,
+#cerrar-sesion {
+    padding: 13px;
+    background: #d4af62;
+    color: #101014;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#formulario-producto button:hover,
+#cerrar-sesion:hover {
+    background: #e7c77e;
+}
+
+#lista-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+.tarjeta-producto {
+    background: #101014;
+    border: 1px solid #44444d;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.tarjeta-producto img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.tarjeta-producto h4 {
+    color: #d4af62;
+    margin: 10px 0 5px;
+}
+
+.tarjeta-producto p {
+    color: #cccccc;
+    font-size: 13px;
+}
+.boton-eliminar {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    background: #a83232;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.boton-eliminar:hover {
+    background: #c94343;
+}

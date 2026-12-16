@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración | JS Collection</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <main class="contenedor-admin">
+
+        <h1>JS COLLECTION</h1>
+        <h2>Panel de administración</h2>
+
+        <!-- INICIO DE SESIÓN -->
+        <form id="formulario-login">
+
+            <label for="correo">Correo electrónico</label>
+            <input
+                type="email"
+                id="correo"
+                placeholder="Tu correo"
+                required
+            >
+
+            <label for="contrasena">Contraseña</label>
+            <input
+                type="password"
+                id="contrasena"
+                placeholder="Tu contraseña"
+                required
+            >
+
+            <button type="submit">Iniciar sesión</button>
+
+            <p id="mensaje"></p>
+
+        </form>
+
+        <!-- PANEL DE ADMINISTRACIÓN -->
+        <section id="panel-administracion" hidden>
+
+            <h2>Administrar diseños</h2>
+
+            <button id="cerrar-sesion" type="button">
+                Cerrar sesión
+            </button>
+
+            <h3>Agregar nuevo diseño</h3>
+
+            <form id="formulario-producto">
+
+                <label for="nombre-producto">Nombre del diseño</label>
+                <input
+                    type="text"
+                    id="nombre-producto"
+                    placeholder="Ej: Camiseta estampada"
+                    required
+                >
+
+                <label for="categoria-producto">Colección</label>
+                <select id="categoria-producto" required>
+                    <option value="">Selecciona una colección</option>
+                    <option value="casual">Colección casual</option>
+                    <option value="navidad">Colección navideña</option>
+                </select>
+
+                <label for="imagen-producto">Imagen del diseño</label>
+                <input
+                    type="file"
+                    id="imagen-producto"
+                    accept="image/*"
+                    required
+                >
+
+                <button type="submit">Subir diseño</button>
+
+                <p id="mensaje-producto"></p>
+
+            </form>
+
+            <h3>Diseños publicados</h3>
+
+            <div id="lista-productos">
+                <!-- Aquí aparecerán los productos -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="admin.js"></script>
+
+</body>
+</html>
+

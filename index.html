@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JS Collection | Estampados personalizados</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+
+        <a href="#inicio" class="marca">
+            
+        </a>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#casual">Colección casual</a>
+            <a href="#navidad">Navidad</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- PORTADA -->
+        <section id="inicio" class="portada">
+
+            <div class="contenido-portada">
+
+                <p class="etiqueta">JS COLLECTION PRESENTA</p>
+
+                <h1 class="titulo-principal">Estilo que te representa</h1>
+
+                <p class="descripcion-portada">
+                    Descubre nuestros diseños estampados
+                    y encuentra el estilo que va contigo.
+                </p>
+
+                <a href="#casual" class="boton">
+                    Explorar colección
+                </a>
+
+            </div>
+                <div class="logo">
+                  <img src="imagenes/logo-js.jpg" alt="JS Collection">
+                </div>
+
+
+        </section>
+
+
+       <!-- COLECCIÓN CASUAL -->
+
+   <section id="casual" class="coleccion">
+
+    <div class="titulo-seccion">
+
+        <span>01 / NUESTRA COLECCIÓN</span>
+
+        <h2>Colección casual</h2>
+
+        <p>
+            Diseños para acompañarte en cualquier ocasión.
+        </p>
+
+    </div>
+
+    <div class="productos" id="productos-casuales">
+
+    </div>
+
+</section>
+
+
+
+        <!-- COLECCIÓN NAVIDEÑA -->
+        <section id="navidad" class="coleccion navidad">
+
+            <div class="titulo-seccion">
+
+                <span>02 / EDICIÓN ESPECIAL</span>
+
+                <h2>Colección navideña</h2>
+
+                <p>
+                    Diseños especiales para compartir la magia de la Navidad.
+                </p>
+
+            </div>
+
+            <div class="productos" id="productos-navideños">
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="contacto">
+
+            <span>¿TE GUSTÓ ALGÚN DISEÑO?</span>
+
+            <h2>Hablemos de tu próximo pedido</h2>
+
+            <p class="contactos">
+                Escríbenos para consultar precios,
+                disponibilidad y detalles de nuestros productos.
+            </p>
+
+            <button
+                class="boton-consulta"
+                data-producto="Información general sobre los productos"
+            >
+                Contactar por WhatsApp
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <p>JS COLLECTION</p>
+
+        <span>Estampados personalizados</span>
+
+        <small>© <span id="anio"></span> JS Collection. Todos los derechos reservados.</small>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
